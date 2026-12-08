@@ -12,5 +12,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const PREDICTION =
   "Lowest SOL in the next 24h: $57.42 — breaks the $58.66 support as the post-crash bounce fades into the Fed decision, retesting the Dec 6 low zone.";
 
-mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", PREDICTION, "utf8");
+const OUT_DIR = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+
+mkdirSync(OUT_DIR, { recursive: true });
+writeFileSync(`${OUT_DIR}/entry.txt`, PREDICTION, "utf8");

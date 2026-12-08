@@ -3,6 +3,10 @@
 Entry for the make.fun bounty **"Prediction: Solana's Lowest Price in the Next 24 Hours"**
 (`u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b`).
 
+[![make.fun](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
+[![rank](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b/korket-cengi/sol-lowest-prediction-24h/rank.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
+[![reward](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b/korket-cengi/sol-lowest-prediction-24h/reward.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
+
 `main.ts` (Node 22, no dependencies) writes a single one-line prediction to
 `/output/entry.txt`: a specific lowest SOL price in USD for the next 24 hours
 plus a short reason.
